@@ -34,7 +34,7 @@
                     <h2 class="text-2xl font-bold text-zinc-300 font-mono">
                         <span class="text-purple-500">//</span> {{ __('messages.about_me') }}
                     </h2>
-                    <a href="{{ app()->getLocale() === 'en' ? '/Resume_Thiago_2025.pdf' : '/Curriculum_Thiago_2025.pdf' }}"
+                    <a href="{{ app()->getLocale() === 'en' ? '/Thiago-Fraga-CV.pdf' : '/Curriculum_Thiago_2025.pdf' }}"
                        target="_blank"
                        class="inline-flex items-center gap-2 px-4 py-2 bg-purple-600 hover:bg-purple-500 text-white rounded-lg font-mono text-sm font-semibold transition-colors">
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -72,6 +72,14 @@
                             <li class="flex gap-2">
                                 <span class="text-green-500 mt-1">▹</span>
                                 <span>{!! __('messages.exp_elogroup_1') !!}</span>
+                            </li>
+                            <li class="flex gap-2">
+                                <span class="text-green-500 mt-1">▹</span>
+                                <span>{!! __('messages.exp_elogroup_2') !!}</span>
+                            </li>
+                            <li class="flex gap-2">
+                                <span class="text-green-500 mt-1">▹</span>
+                                <span>{!! __('messages.exp_elogroup_3') !!}</span>
                             </li>
                         </ul>
                     </div>
