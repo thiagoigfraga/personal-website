@@ -96,7 +96,7 @@ return [
     'english' => 'Inglês',
 
     // Home Page Content
-    'job_title' => 'Desenvolvedor de Software Jr.',
+    'job_title' => 'Desenvolvedor Laravel & Livewire',
     'job_ecosystem' => 'Ecossistema PHP/Laravel',
     'job_field' => 'Computação',
     'location' => 'Guarapuava, Paraná, Brasil',
@@ -106,9 +106,11 @@ return [
     'about_p2' => 'Hábil na <span class="font-bold text-purple-500">resolução de problemas</span> e na entrega de soluções de <span class="font-bold text-purple-500">software de alta qualidade</span>, com foco em <span class="font-bold text-purple-500">UX/UI Design</span> e desenvolvimento de <span class="font-bold text-purple-500">aplicações web escaláveis</span>.',
 
     // Experience - Elogroup
-    'job_title_jr_developer' => 'Desenvolvedor de Software Jr.',
+    'job_title_jr_developer' => 'Desenvolvedor de Software',
     'company_elogroup' => 'Elogroup (Consultoria e Transformação Digital)',
-    'exp_elogroup_1' => 'Desenvolvimento de software e <span class="font-bold text-green-500">transformação digital</span> aplicando conhecimentos em <span class="font-bold text-green-500">tecnologia</span> e <span class="font-bold text-green-500">desenvolvimento</span>',
+    'exp_elogroup_1' => 'Desenvolvimento de módulos para uma <span class="font-bold text-green-500">plataforma financeira de grande escala do setor público</span>, usada por equipes de finanças governamentais',
+    'exp_elogroup_2' => 'Funcionalidades de previsão de receita e, depois, <span class="font-bold text-green-500">relatório anual de gestão</span> consolidando relatórios de atividades de vários departamentos',
+    'exp_elogroup_3' => 'Tradução de requisitos de negócio complexos e cheios de regras em software confiável, identificando <span class="font-bold text-green-500">lacunas de especificação</span> antes que virem bugs em produção',
 
     // Experience - Tagee
     'job_title_intern' => 'Estagiário em Desenvolvimento de Software',

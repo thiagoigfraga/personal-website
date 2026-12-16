@@ -149,26 +149,28 @@ return [
     'clippy_translation' => 'Update: Translation to English now available! Click PT in the menu.',
     
     // Home Page Content
-    'job_title' => 'Jr. Software Developer',
-    'job_ecosystem' => 'PHP/Laravel Ecosystem',
+    'job_title' => 'Laravel & Livewire Developer',
+    'job_ecosystem' => 'Full-stack Web Apps & Payment Integrations',
     'job_field' => 'Computer Science',
     'location' => 'Guarapuava, Paraná, Brazil',
     
     // About Section
-    'about_p1' => '<span class="font-bold text-purple-500">Dedicated</span> Software Developer with a <span class="font-bold text-purple-500">solid foundation in computational mathematics</span> and <span class="font-bold text-purple-500">user experience</span>. Advanced knowledge of <span class="font-bold text-purple-500">PHP</span>, <span class="font-bold text-purple-500">JavaScript</span> languages and modern frameworks like <span class="font-bold text-purple-500">Laravel</span> and <span class="font-bold text-purple-500">React.js</span>.',
-    'about_p2' => 'Skilled in <span class="font-bold text-purple-500">problem solving</span> and delivering <span class="font-bold text-purple-500">high-quality software</span> solutions, with a focus on <span class="font-bold text-purple-500">UX/UI Design</span> and developing <span class="font-bold text-purple-500">scalable web applications</span>.',
+    'about_p1' => 'Software developer with a <span class="font-bold text-purple-500">B.Sc. in Computer Science</span> and a <span class="font-bold text-purple-500">UX/UI background</span>, working mainly with <span class="font-bold text-purple-500">PHP/Laravel</span>, <span class="font-bold text-purple-500">Livewire</span>, Alpine.js, Tailwind CSS and <span class="font-bold text-purple-500">React</span>. I build full-stack web applications and <span class="font-bold text-purple-500">payment/API integrations</span> for businesses that need reliable software.',
+    'about_p2' => 'What sets my work apart is how I approach <span class="font-bold text-purple-500">requirements</span>: I surface specification gaps early and document decisions, so fewer surprises reach production. I use a <span class="font-bold text-purple-500">spec-driven, AI-assisted workflow</span> (Claude Code) with human review on every change — speed without losing control of quality.',
     
     // Experience - Elogroup
-    'job_title_jr_developer' => 'Jr. Software Developer',
+    'job_title_jr_developer' => 'Software Developer',
     'company_elogroup' => 'Elogroup (Digital Transformation Consulting)',
-    'exp_elogroup_1' => 'Software development and <span class="font-bold text-green-500">digital transformation</span> applying <span class="font-bold text-green-500">technology</span> and <span class="font-bold text-green-500">development</span> knowledge',
+    'exp_elogroup_1' => 'Building modules for a <span class="font-bold text-green-500">large-scale public-sector financial platform</span> used by government finance teams',
+    'exp_elogroup_2' => 'Revenue-forecasting features, then <span class="font-bold text-green-500">annual management reporting</span> consolidating activity reports across multiple departments',
+    'exp_elogroup_3' => 'Translating complex, rule-heavy business requirements into reliable software, identifying <span class="font-bold text-green-500">specification gaps</span> before they become production bugs',
 
     // Experience - Tagee
     'job_title_intern' => 'Software Development Intern',
     'company_tagee' => 'Tagee Tech (Software House)',
     'exp_tagee_1' => 'Development and maintenance of web applications with <span class="font-bold text-green-500">Laravel</span>, <span class="font-bold text-green-500">Livewire</span> and <span class="font-bold text-green-500">Alpine.js</span>',
     'exp_tagee_2' => 'Building reusable reactive components with <span class="font-bold text-green-500">Tailwind CSS</span> and <span class="font-bold text-green-500">DaisyUI</span>',
-    'exp_tagee_3' => 'API integrations: <span class="font-bold text-green-500">ViaCEP</span>, <span class="font-bold text-green-500">TomTom Maps</span>, <span class="font-bold text-green-500">Asaas</span>, <span class="font-bold text-green-500">Pagarme</span>... and <span class="font-bold text-green-500">more</span>!',
+    'exp_tagee_3' => 'API integrations: <span class="font-bold text-green-500">payment gateways</span> (Asaas, Pagar.me), <span class="font-bold text-green-500">maps/geocoding</span> (TomTom) and address services (ViaCEP)',
 
     // Experience - Hank Bier
     'job_title_assistant' => 'Attendant and Assistant',
